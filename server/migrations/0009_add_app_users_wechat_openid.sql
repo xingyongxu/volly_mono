@@ -1,0 +1,2 @@
+ALTER TABLE app_users
+ADD COLUMN wechat_openid TEXT DEFAULT NULL;

@@ -1,0 +1,81 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+  min-height: 100vh;
+  padding: $page-padding;
+}
+
+.topBar {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.createButton,
+.syncButton,
+.deleteButton,
+.editButton {
+  @include button-reset;
+  min-width: 160rpx;
+  height: $button-height-sm;
+  padding: 0 $spacing-lg;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+}
+
+.createButton,
+.syncButton {
+  border: 2rpx solid transparent;
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.deleteButton,
+.editButton {
+  border: 2rpx solid $color-border;
+  background: #fff;
+  color: $color-text-primary;
+}
+
+.motionList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.motionCard {
+  width: 100%;
+  max-width: $max-content-width;
+  padding: $spacing-lg;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+.motionName {
+  display: block;
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.motionDesc {
+  display: block;
+  margin-top: $spacing-xs;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.motionMeta {
+  display: flex;
+  gap: $spacing-sm;
+  margin-top: $spacing-md;
+}
+
+.actionRow {
+  display: flex;
+  gap: $spacing-sm;
+  margin-top: $spacing-md;
+}

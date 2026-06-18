@@ -1,0 +1,61 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+  min-height: 100vh;
+  padding: $page-padding;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-md;
+}
+
+.metaList {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.metaLabel {
+  font-size: $font-size-sm;
+  color: $color-text-tertiary;
+}
+
+.metaValue {
+  display: block;
+  margin-top: $spacing-xs;
+  font-size: $font-size-md;
+  color: $color-text-primary;
+  @include text-ellipsis-multi(3);
+}
+
+.actionGroup {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.primaryButton,
+.secondaryButton {
+  @include button-reset;
+  flex: 1;
+  height: $button-height-md;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+}
+
+.primaryButton {
+  border: 2rpx solid transparent;
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.secondaryButton {
+  border: 2rpx solid $color-border;
+  background: #fff;
+  color: $color-text-primary;
+}

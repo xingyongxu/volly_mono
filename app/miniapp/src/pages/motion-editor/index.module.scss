@@ -1,0 +1,89 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+  min-height: 100vh;
+  padding: $page-padding;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+}
+
+.label {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-lg;
+  background: #fff;
+  font-size: $font-size-md;
+}
+
+.input {
+  height: $button-height-md;
+  padding: 0 $spacing-lg;
+}
+
+.textarea {
+  min-height: 280rpx;
+  padding: $spacing-lg;
+}
+
+.deviceGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-sm;
+}
+
+.deviceChip {
+  @include button-reset;
+  min-width: 180rpx;
+  height: $button-height-sm;
+  padding: 0 $spacing-lg;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-button;
+  background: #fff;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.deviceChipActive {
+  border-color: $color-primary;
+  background: rgba(43, 108, 255, 0.1);
+  color: $color-primary;
+}
+
+.submitRow {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.primaryButton,
+.secondaryButton {
+  @include button-reset;
+  flex: 1;
+  height: $button-height-md;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+}
+
+.primaryButton {
+  border: 2rpx solid transparent;
+  background: $color-primary;
+  color: $color-text-white;
+}
+
+.secondaryButton {
+  border: 2rpx solid $color-border;
+  background: #fff;
+  color: $color-text-primary;
+}

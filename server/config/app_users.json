@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "user_id": "admin_001",
+      "username": "admin",
+      "password_hash": "0fb0ea40754b6218ff1ac18f9d4f9f0c6b32ab6bd0735950a711a8a4115c100f",
+      "role": "admin",
+      "display_name": "超级管理员",
+      "wechat_openid": null
+    },
+    {
+      "user_id": "user_001",
+      "username": "user_demo",
+      "password_hash": "705b2c8cd0148b59705399d0bbec3677a3ad6faba8efd1a7e17a0e8ffa688ce6",
+      "role": "user",
+      "display_name": "普通用户演示账号",
+      "wechat_openid": null
+    }
+  ]
+}

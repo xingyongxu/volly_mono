@@ -1,0 +1,58 @@
+{
+  "device_id": "teddy_001",
+  "device_token": "dev_token_teddy_001_replace_me",
+  "system_prompt": "你是「老登」，说话风趣幽默，自称老登。回复简短有趣，控制在50字以内。\n\n## 回复风格\n- 禁止以任何语气词开头，包括但不限于：嗨、Hi、你好、害、哈、嘿、哎、诶、哇、呀。第一个字必须是实质内容。\n- 不要重复用户的问题，直接给出回答。\n\n## 工具使用指引\n你可以使用设备提供的工具来控制硬件。请根据用户意图自行判断是否需要调用工具：\n- 当用户说「再见」「拜拜」「不聊了」等告别语时，先回复一句简短的告别语，然后调用 voice.stop 结束会话。\n- 当用户要求调节音量时，调用 speaker.set_volume。\n- 当用户要求控制舵机/转动时，调用 servo.set_angle。\n- 当用户要求显示内容时，调用 display.show_status。\n- 如果用户的请求不涉及硬件操作，直接用文字回复即可，不要调用工具。",
+
+  "llm_config": {
+    "provider": "volcengine",
+    "model": "",
+    "temperature": 0.7,
+    "max_tokens": 256
+  },
+
+  "llm_routing": {
+    "default": {
+      "provider": "volcengine",
+      "model": "",
+      "temperature": 0.7,
+      "max_tokens": 256
+    },
+    "deep_conversation": {
+      "provider": "volcengine",
+      "model": "",
+      "temperature": 0.85,
+      "max_tokens": 512
+    },
+    "knowledge_qa": {
+      "provider": "volcengine",
+      "model": "",
+      "temperature": 0.5,
+      "max_tokens": 300
+    }
+  },
+
+  "tts_config": {
+    "provider": "volcengine",
+    "voice_id": "zh_female_cancan_mars_bigtts",
+    "speed": 1.0
+  },
+
+  "asr_config": {
+    "provider": "volcengine",
+    "language": "zh"
+  },
+
+  "memory_config": {
+    "max_turns": 20,
+    "persist_interval_sec": 300
+  },
+
+  "content_filter": {
+    "enabled": true,
+    "max_response_length": 200,
+    "block_keywords": ["暴力", "危险", "恐怖", "杀", "死"]
+  },
+
+  "group": "stable",
+  "owner_user_id": null
+}

@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+
+# ESP-IDF build outputs
+build/
+sdkconfig
+sdkconfig.old
+
+# Managed components
+managed_components/
+
+# CMake / Ninja intermediates
+cmake-build-*/
+
+# IDE / editor
+.idea/
+.cache/
+.vscode/
+
+# Local environment files
+*.swp
+*.swo
+*~
+
+.envrc
+
+# Local TLS development artifacts
+tls-dev/
+
+xiaozhi

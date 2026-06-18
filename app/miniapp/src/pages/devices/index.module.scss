@@ -1,0 +1,110 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+  min-height: 100vh;
+  padding: $page-padding;
+}
+
+.searchCard {
+  width: 100%;
+  max-width: $max-content-width;
+  padding: $spacing-lg;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+.searchInput {
+  width: 100%;
+  height: $button-height-md;
+  padding: 0 $spacing-lg;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-button;
+  background: #f8fafc;
+  font-size: $font-size-md;
+}
+
+.filterRow {
+  display: flex;
+  gap: $spacing-sm;
+  margin-top: $spacing-md;
+}
+
+.filterButton {
+  @include button-reset;
+  flex: 1;
+  height: $button-height-sm;
+  border: 2rpx solid $color-border;
+  border-radius: $radius-button;
+  background: #fff;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+}
+
+.filterButtonActive {
+  border-color: $color-primary;
+  background: rgba(43, 108, 255, 0.1);
+  color: $color-primary;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+}
+
+.deviceCard {
+  width: 100%;
+  max-width: $max-content-width;
+  padding: $spacing-lg;
+  background: $color-bg-card;
+  border-radius: $radius-lg;
+  box-shadow: $shadow-card;
+}
+
+.cardTop,
+.cardBottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-md;
+}
+
+.cardBottom {
+  margin-top: $spacing-md;
+}
+
+.deviceMeta {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xs;
+  min-width: 0;
+}
+
+.deviceName {
+  font-size: $font-size-lg;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+  @include text-ellipsis;
+}
+
+.deviceDesc,
+.deviceExtra {
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  @include text-ellipsis;
+}
+
+.viewButton {
+  @include button-reset;
+  min-width: 180rpx;
+  height: $button-height-sm;
+  border: 2rpx solid transparent;
+  border-radius: $radius-button;
+  background: $color-primary;
+  color: $color-text-white;
+  font-size: $font-size-sm;
+}

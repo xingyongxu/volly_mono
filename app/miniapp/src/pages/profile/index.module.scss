@@ -1,0 +1,60 @@
+@use '@/styles/variables.scss' as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+  min-height: 100vh;
+  padding: $page-padding;
+}
+
+.profileCard {
+  width: 100%;
+  max-width: $max-content-width;
+  padding: $spacing-xl $spacing-lg;
+  border-radius: $radius-xl;
+  background: linear-gradient(180deg, #ffffff 0%, #f7f9fc 100%);
+  box-shadow: $shadow-card;
+}
+
+.name {
+  display: block;
+  font-size: 44rpx;
+  font-weight: $font-weight-semibold;
+  color: $color-text-primary;
+}
+
+.meta {
+  display: block;
+  margin-top: $spacing-sm;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: $spacing-md;
+}
+
+.logoutButton,
+.loginButton {
+  @include button-reset;
+  width: 100%;
+  height: $button-height-md;
+  border-radius: $radius-button;
+  font-size: $font-size-sm;
+}
+
+.logoutButton {
+  border: 2rpx solid transparent;
+  background: $color-error;
+  color: $color-text-white;
+}
+
+.loginButton {
+  border: 2rpx solid $color-border;
+  background: #fff;
+  color: $color-text-primary;
+}

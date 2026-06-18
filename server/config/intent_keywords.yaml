@@ -1,0 +1,30 @@
+# 意图关键词配置 — 运维人员可直接修改此文件，无需重新部署
+# 修改后重启服务即生效（V2 支持热加载）
+
+deep_conversation:
+  keywords:
+    - "讲个故事"
+    - "编一个"
+    - "创作"
+    - "写一篇"
+    - "想象一下"
+    - "如果有一天"
+  context_rules:
+    - condition: "history_len > 5"
+      action: "escalate"
+
+knowledge_qa:
+  keywords:
+    - "为什么"
+    - "怎么回事"
+    - "原理是"
+    - "帮我算"
+    - "比较一下"
+    - "什么意思"
+    - "是什么"
+
+# 组合规则：多关键词命中时的优先级（从高到低）
+priority_order:
+  - "knowledge_qa"
+  - "deep_conversation"
+  - "default"

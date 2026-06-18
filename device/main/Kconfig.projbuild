@@ -1,0 +1,48 @@
+menu "Edge Volly Configuration"
+
+config EDGE_VOLLY_WIFI_AP_SSID_PREFIX
+    string "Provisioning AP SSID prefix"
+    default "EdgeVolly-"
+    help
+        SSID prefix for the provisioning SoftAP. The MAC suffix will be appended.
+
+config EDGE_VOLLY_WIFI_AP_PASSWORD
+    string "Provisioning AP password"
+    default "12345678"
+    help
+        Password for the provisioning SoftAP (>= 8 chars). Empty for open AP.
+
+config EDGE_VOLLY_WEBSOCKET_URL
+    string "WebSocket server URL"
+    default ""
+    help
+        Remote websocket endpoint, for example ws://host:port/xiaozhi/v1/ or wss://host/ws
+
+config EDGE_VOLLY_WEBSOCKET_TOKEN
+    string "WebSocket bearer token"
+    default ""
+    help
+        Optional bearer token. If the value contains no spaces, "Bearer " will be prefixed automatically.
+
+config EDGE_VOLLY_DEVICE_ID
+    string "Device ID"
+    default ""
+    help
+        Optional device identifier sent in the websocket Device-Id header.
+        Leave empty to fall back to the MAC-derived device id.
+
+config EDGE_VOLLY_WEBSOCKET_PROTOCOL_VERSION
+    int "WebSocket protocol version"
+    range 1 3
+    default 1
+    help
+        xiaozhi-style websocket protocol version. Control plane currently targets version 1.
+
+config EDGE_VOLLY_WEBSOCKET_HELLO_TIMEOUT_MS
+    int "WebSocket hello timeout (ms)"
+    range 1000 30000
+    default 10000
+    help
+        Maximum time to wait for server hello after websocket connected.
+
+endmenu
