@@ -14,6 +14,7 @@ volly_mono/
 ├── server/                   # Python 云端服务与设备接入层
 ├── device/                   # ESP32-S3 + ESP-IDF 设备固件
 ├── .gitignore
+├── LICENSE
 ├── README.md
 └── agent.md
 ```
@@ -160,3 +161,13 @@ idf.py -p /dev/cu.usbmodemXXXX flash monitor
 4. `app/webapp/README.md`
 5. `app/LOCAL_DEV_CHECKLIST.md`
 6. `device/README.md`
+
+## 许可证
+
+本仓库代码采用 [GNU AGPL-3.0](LICENSE) 许可证。
+
+- 可以自由使用、修改和分发，包括商业用途
+- 对本仓库代码修改或二次开发后，分发或通过网络对外提供服务时，必须以 AGPL-3.0 公开完整对应的源码
+- 第三方依赖与组件沿用各自的许可证
+
+Copyright (c) 2026 xingyongxu
