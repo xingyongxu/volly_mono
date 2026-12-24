@@ -1,6 +1,6 @@
 # 数据模型与迁移说明
 
-本文档描述当前 Volly Cloud 的 SQLite 数据结构、多租户边界，以及启动阶段 migration / bootstrap 的真实行为。
+本文档描述当前 server 的 SQLite 数据结构、多租户边界，以及启动阶段 migration / bootstrap 的真实行为。
 
 ## 背景
 

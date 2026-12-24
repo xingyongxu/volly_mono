@@ -1,4 +1,4 @@
-# Edge Volly 设备协议
+# device 设备协议
 
 供设备端与云端联调用。当前实现基于单条 `WebSocket /ws` 长连接，文本消息使用 JSON，音频使用 WebSocket binary frame。
 

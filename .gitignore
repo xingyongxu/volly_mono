@@ -1,0 +1,68 @@
+# macOS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.sw?
+*~
+
+# Environment
+.env
+.env.*
+!.env.example
+.envrc
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node / Frontend
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.cache/
+**/.turbo/
+**/.eslintcache
+**/*.tsbuildinfo
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.venv/
+venv/
+env/
+ENV/
+
+# Server local data
+/server/data/
+/server/devices/*.json
+!/server/devices/teddy_001.json
+/server/config/providers.yaml
+
+# Miniapp local artifacts
+/app/miniapp/.pai/
+
+# ESP-IDF / device
+/device/build/
+/device/sdkconfig
+/device/sdkconfig.old
+/device/managed_components/
+/device/cmake-build-*/
+/device/tls-dev/
+
+# Temporary assets
+*.wav

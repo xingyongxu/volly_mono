@@ -1,4 +1,4 @@
-# Volly Cloud
+# server
 
 智能语音硬件的云端中间层，负责把设备侧的音频、文本和 MCP 工具能力接到 ASR、LLM、TTS 与设备管理体系。
 
