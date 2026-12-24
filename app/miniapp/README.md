@@ -187,10 +187,10 @@ npm run build:h5    # H5 生产构建
 
 ### 方式一：微信小程序开发
 
-1. 安装依赖
+1. 在仓库根目录执行以下命令安装依赖
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/miniapp
+cd app/miniapp
 npm install --legacy-peer-deps
 ```
 
@@ -274,10 +274,10 @@ npm run build:h5
 
 ## 与后端联调
 
-建议同时启动云端后端：
+建议在仓库根目录执行以下命令，启动云端后端：
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/cloud
+cd server
 docker-compose up -d --build
 ```
 

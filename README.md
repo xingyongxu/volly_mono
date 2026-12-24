@@ -74,6 +74,8 @@ volly_mono/
 
 ## 快速开始
 
+以下命令均从仓库根目录执行。
+
 ### 1. 环境准备
 
 建议先准备：
@@ -88,7 +90,7 @@ volly_mono/
 ### 2. 启动 `server`
 
 ```bash
-cd /Users/leo/workspace/volly_mono/server
+cd server
 cp .env.example .env
 pip install -r requirements.txt
 python main.py
@@ -103,7 +105,7 @@ uvicorn main:app --reload --port 8000
 ### 3. 启动 `webapp`
 
 ```bash
-cd /Users/leo/workspace/volly_mono/app/webapp
+cd app/webapp
 npm install
 npm run dev
 ```
@@ -119,7 +121,7 @@ npm run preview
 ### 4. 启动 `miniapp`
 
 ```bash
-cd /Users/leo/workspace/volly_mono/app/miniapp
+cd app/miniapp
 npm install --legacy-peer-deps
 npm run dev:weapp
 ```
@@ -133,7 +135,7 @@ npm run dev:h5
 ### 5. 构建设备固件
 
 ```bash
-cd /Users/leo/workspace/volly_mono/device
+cd device
 source /path/to/esp-idf/export.sh
 idf.py build
 ```

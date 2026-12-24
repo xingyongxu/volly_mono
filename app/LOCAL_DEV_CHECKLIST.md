@@ -8,6 +8,8 @@
 
 建议按下面顺序执行，不要跳步。
 
+文中目录名沿用迁移前的写法：`cloud/`、`webapp/`、`miniapp/` 分别对应现在的 `server/`、`app/webapp/`、`app/miniapp`。所有命令均从仓库根目录执行。
+
 ## 0. 环境准备
 
 先确认本机具备：
@@ -29,7 +31,7 @@ brew install opus
 项目根目录：
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app
+cd volly_mono
 ls
 ```
 
@@ -44,7 +46,7 @@ ls
 ### 方式 A：Docker 启动，推荐
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/cloud
+cd server
 cp .env.example .env
 docker-compose up -d --build
 ```
@@ -67,7 +69,7 @@ curl http://127.0.0.1:8000/health
 ### 方式 B：本地 Python 启动
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/cloud
+cd server
 cp .env.example .env
 python3 -m venv .venv
 source .venv/bin/activate
@@ -92,7 +94,7 @@ FORCE_MOCK_LLM=true
 安装依赖：
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/webapp
+cd app/webapp
 npm install
 ```
 
@@ -137,7 +139,7 @@ npm run preview
 安装依赖：
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/miniapp
+cd app/miniapp
 npm install --legacy-peer-deps
 ```
 
@@ -186,7 +188,7 @@ npm install --legacy-peer-deps
 1. 启动 `cloud`
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/cloud
+cd server
 cp .env.example .env
 docker-compose up -d --build
 curl http://127.0.0.1:8000/health
@@ -195,7 +197,7 @@ curl http://127.0.0.1:8000/health
 2. 启动 `webapp`
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/webapp
+cd app/webapp
 npm install
 npm run dev
 ```
@@ -203,7 +205,7 @@ npm run dev
 3. 启动 `miniapp`
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/miniapp
+cd app/miniapp
 npm install --legacy-peer-deps
 npm run dev:weapp
 ```
@@ -224,7 +226,7 @@ npm run dev:weapp
 ### 后端
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/cloud
+cd server
 docker-compose up -d --build
 docker-compose logs -f
 curl http://127.0.0.1:8000/health
@@ -233,7 +235,7 @@ curl http://127.0.0.1:8000/health
 ### 网页端
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/webapp
+cd app/webapp
 npm install
 npm run dev
 npm run build
@@ -243,7 +245,7 @@ npm run preview
 ### 小程序
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/miniapp
+cd app/miniapp
 npm install --legacy-peer-deps
 npm run dev:weapp
 npm run build:weapp

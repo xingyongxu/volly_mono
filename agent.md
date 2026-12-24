@@ -175,10 +175,12 @@ volly_mono/
 
 ## 命令速查
 
+以下命令均从仓库根目录执行。
+
 ### `webapp`
 
 ```bash
-cd /Users/leo/workspace/volly_mono/app/webapp
+cd app/webapp
 npm install
 npm run dev
 npm run build
@@ -188,7 +190,7 @@ npm run lint
 ### `miniapp`
 
 ```bash
-cd /Users/leo/workspace/volly_mono/app/miniapp
+cd app/miniapp
 npm install --legacy-peer-deps
 npm run dev:weapp
 npm run build:weapp
@@ -198,7 +200,7 @@ npm run dev:h5
 ### `server`
 
 ```bash
-cd /Users/leo/workspace/volly_mono/server
+cd server
 cp .env.example .env
 pip install -r requirements.txt
 python main.py
@@ -207,7 +209,7 @@ python main.py
 ### `device`
 
 ```bash
-cd /Users/leo/workspace/volly_mono/device
+cd device
 source /path/to/esp-idf/export.sh
 idf.py build
 idf.py -p /dev/cu.usbmodemXXXX flash monitor

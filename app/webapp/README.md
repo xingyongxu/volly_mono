@@ -154,8 +154,10 @@ base: '/web/'
 
 ## 安装依赖
 
+在仓库根目录执行：
+
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/webapp
+cd app/webapp
 npm install
 ```
 
@@ -191,10 +193,10 @@ http://localhost:5173/
 
 ### 与后端联调
 
-建议同时启动云端服务：
+建议在仓库根目录执行以下命令，启动云端服务：
 
 ```bash
-cd /Users/bytedance/playground/volly/volly_app/cloud
+cd server
 docker-compose up -d --build
 ```
 
